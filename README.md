@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BRIDGE — Notice Explainer
 
 BRIDGE is an educational notice explainer. Users can paste a notice or upload one text-based PDF,
@@ -128,3 +129,7 @@ app's Secrets settings. This workspace currently has no Git repository configure
 must wait until a repository and cloud account are available. Do not commit
 `.streamlit/secrets.toml`, API keys, or the local database. The FastAPI service remains a local
 workshop API unless separately approved for hosting.
+=======
+# BRIDGE-NOTICE
+BRIDGE is an AI-powered notice explainer that turns pasted or image-based notices into simple summaries. Users can ask questions and get clear answers in English, Hindi, or Telugu, grounded in the notice. Summaries and conversations are saved so they can be revisited later.
+>>>>>>> c63af8e586d427a1acaa71979e976a924d6e981b
