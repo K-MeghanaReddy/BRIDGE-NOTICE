@@ -1,0 +1,6 @@
+streamlit
+fastapi
+uvicorn
+pypdf
+google-genai
+httpx2
